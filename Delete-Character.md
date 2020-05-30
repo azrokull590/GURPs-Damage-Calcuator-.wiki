@@ -8,3 +8,5 @@ _Should we delete him?_
 ![](https://i.imgur.com/tDSgz3t.png)
 
  _Farwell Vargoth!_
+
+## Technical Stuff 
