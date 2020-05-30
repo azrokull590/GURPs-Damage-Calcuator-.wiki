@@ -8,4 +8,6 @@ This is achieved using a list of classes where each position in the list is a ch
  _Alaric the Goth lightly armored warrior with a laser cannon_
 
 
-![](https://imgur.com/Litc9OK)
+![](https://i.imgur.com/Litc9OK.png)
+
+ _A power host of warriors!_
