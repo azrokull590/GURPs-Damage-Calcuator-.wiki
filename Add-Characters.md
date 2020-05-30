@@ -7,4 +7,5 @@ This is achieved using a list of classes where each position in the list is a ch
 
  _Alaric the Goth lightly armored warrior with a laser cannon_
 
-Whenever you add characters 
+
+![](https://imgur.com/Litc9OK)
