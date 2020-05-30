@@ -1,1 +1,1 @@
-![](https://giphy.com/gifs/l0u8Q59upftaqMTCet)
+https://media3.giphy.com/media/l0u8Q59upftaqMTCet/giphy.gif
